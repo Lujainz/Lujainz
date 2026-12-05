@@ -7,7 +7,7 @@ I'm Lujain Alshehri 👋
 </h3>
 
 <p align="center">
-Computer Science graduate specialized in Software Engineering 💻
+Software/AI Engineer 💻
 </p>
 
 <br>
